@@ -1,0 +1,15 @@
+# Welcome to the devnull wiki!
+
+## Elder Scrolls 4R: Oblivion Remastered
+- [TES4R Oblivion Remastered: Oscuro's Oblivion Overhaul Remastered Slim](https://www.nexusmods.com/oblivionremastered/mods/2759)
+
+## Elder Scrolls 4: Oblivion
+- [Oscuro's Oblivion Overhaul Guide Archive](https://web.archive.org/web/20110808134141/http://devnull.sweetdanger.net/OOO/)
+- [TES4 Oblivion Dev/Null Archive](https://web.archive.org/web/20110810132556/http://devnull.sweetdanger.net/home.html]
+- [TOTO: The Oblivion Texture Overhaul Archive](https://web.archive.org/web/20110808141630/http://devnull.sweetdanger.net/obliviontextureoverhaul.html)
+- [TOQL: The Oblivion Quest List Archive](https://web.archive.org/web/20111002180809/http://knol.google.com/k/toql-the-oblivion-quest-list)
+
+## FoundryVTT: Generic Universal Role-Playing System (GURPS)
+- [Night Vision for GURPS Game Aid](https://foundryvtt.com/packages/gurps-night-vision)
+- [GURPS Traps (GURPS Game Aid](https://foundryvtt.com/packages/gurps-traps)
+

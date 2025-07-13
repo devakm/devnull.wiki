@@ -6,8 +6,10 @@
 - [TES4R Oblivion Remastered: Oscuro's Oblivion Overhaul Remastered Slim](https://www.nexusmods.com/oblivionremastered/mods/2759)
 
 ## Elder Scrolls 4: Oblivion
-- [Oscuro's Oblivion Overhaul](https://www.nexusmods.com/oblivion/mods/15256)
+- [Oscuro's Oblivion Overhaul (on NexusMods)](https://www.nexusmods.com/oblivion/mods/15256)
+- [FCOM: Convergence (on NexusMods)](https://www.nexusmods.com/oblivion/mods/12249)
 - [Oscuro's Oblivion Overhaul Guide (Archive)](https://web.archive.org/web/20110808134141/http://devnull.sweetdanger.net/OOO/)
+- [FCOM: Convergence Guide (Archive)](https://web.archive.org/web/20110808135110/http://devnull.sweetdanger.net/convergence.html)
 - [TES4 Oblivion Dev/Null (Archive)](https://web.archive.org/web/20110810132556/http://devnull.sweetdanger.net/home.html)
 - [UESP: Oblivion Mods FAQ (circa 2009)](https://cs.uesp.net/wiki/Oblivion_Mods_FAQ) 
 - [TOTO: The Oblivion Texture Overhaul (Archive)](https://web.archive.org/web/20110808141630/http://devnull.sweetdanger.net/obliviontextureoverhaul.html)

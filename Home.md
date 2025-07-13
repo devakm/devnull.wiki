@@ -11,7 +11,8 @@
 - [Oscuro's Oblivion Overhaul Guide (Archive)](https://web.archive.org/web/20110808134141/http://devnull.sweetdanger.net/OOO/)
 - [FCOM: Convergence Guide (Archive)](https://web.archive.org/web/20110808135110/http://devnull.sweetdanger.net/convergence.html)
 - [TES4 Oblivion Dev/Null (Archive)](https://web.archive.org/web/20110810132556/http://devnull.sweetdanger.net/home.html)
-- [UESP: Oblivion Mods FAQ (circa 2009)](https://cs.uesp.net/wiki/Oblivion_Mods_FAQ) 
+- [UESP CS Wiki: Oblivion Mods FAQ (circa 2009)](https://cs.uesp.net/wiki/Oblivion_Mods_FAQ) 
+- [UESP CS Wiki: De-Isolation Tutorial](https://cs.uesp.net/w/index.php?title=De-Isolation_Tutorial)
 - [TOTO: The Oblivion Texture Overhaul (Archive)](https://web.archive.org/web/20110808141630/http://devnull.sweetdanger.net/obliviontextureoverhaul.html)
 - [TOQL: The Oblivion Quest List (Archive)](https://web.archive.org/web/20111002180809/http://knol.google.com/k/toql-the-oblivion-quest-list)
 

@@ -1,6 +1,7 @@
 Oblivion Construction Set (and CSE) does not fully support the Remastered version due to the added reguirements of the UE5 layer. Most of these issues can be solved using xEdit scripts, but the workflow to do this involves significant post-processing steps using xEdit scripts after making changes in CS. 
 
 Requirements: CSE, xEdit 4.1.5o (only available on xEdit Discord channel), UE4SS, TesSyncMapInjector, Magic Loader 2.
+- https://www.nexusmods.com/oblivion/mods/36370
 - https://www.nexusmods.com/oblivionremastered/mods/32
 - https://www.nexusmods.com/oblivionremastered/mods/282
 - https://www.nexusmods.com/oblivionremastered/mods/1966

@@ -4,6 +4,7 @@
 
 ## Elder Scrolls 4R: Oblivion Remastered
 - [TES4R Oblivion Remastered: Oscuro's Oblivion Overhaul Remastered Slim](https://www.nexusmods.com/oblivionremastered/mods/2759)
+- [TES4R Oblivion Remastered: Oblivion Remastered and the Oblivion Construction Set](https://github.com/devakm/devnull/wiki/Oblivion-Remastered-and-the-Oblivion-Construction-Set)
 
 ## Elder Scrolls 4: Oblivion
 - [Oscuro's Oblivion Overhaul (on NexusMods)](https://www.nexusmods.com/oblivion/mods/15256)

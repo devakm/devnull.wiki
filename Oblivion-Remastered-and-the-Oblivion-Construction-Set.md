@@ -1,0 +1,18 @@
+Oblivion Construction Set (and CSE) does not fully support the Remastered version due to the added reguirements of the UE5 layer. Most of these issues can be solved using xEdit scripts, but the workflow to do this involves significant post-processing steps using xEdit scripts after making changes in CS. 
+
+Requirements: CSE, xEdit 4.1.5o (only available on xEdit Discord channel), UE4SS, TesSyncMapInjector, Magic Loader 2.
+- https://www.nexusmods.com/oblivionremastered/mods/32
+- https://www.nexusmods.com/oblivionremastered/mods/282
+- https://www.nexusmods.com/oblivionremastered/mods/1966
+- https://www.nexusmods.com/oblivionremastered/mods/1272
+
+Post-processing steps using xEdit scripts. 
+- Run xEdit **Fix and Port Script** on all cell REFRs except those that point to a LVLC. https://www.nexusmods.com/oblivionremastered/mods/1132
+- Run one of the xEdit **Magic** scripts to generate a Magic Loader 2 localization JSON for all in-game text. These are Magic Keystrings, Magic Messages, Magic Cell Exporter by Pandreya: https://next.nexusmods.com/profile/Pandreya/mods?gameId=7587
+https://www.nexusmods.com/oblivionremastered/mods/4731
+
+Some issues have still not been solved, though. Here is a partial list:
+- The Construction Set (and CSE) Script Compiler works fine for Remastered except when you need to pass Script Variables to the new message Localization layer in UE5. There is a good description of this issue and how to hack it here: https://forums.nexusmods.com/topic/13515673-oblivion-remaster-cant-get-message-function-to-print-variable-with-g-or-0f/ 
+- Plugins altered to run in Remastered cannot be opened in Construction Set
+- Most Cell changes/additions require extra data to register with UE5 layer, which can be solved using the xEdit fixmod script https://www.nexusmods.com/oblivionremastered/mods/1132
+- New objects must use UE4SS TesSyncMapInjector to map the Oblivion FormId to the UE form path. https://www.nexusmods.com/oblivionremastered/mods/1272

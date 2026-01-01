@@ -1,6 +1,6 @@
 ![OOOInstallerFloydian1](https://github.com/user-attachments/assets/4f936993-ee85-4709-9dba-10332a438399)
 
-# Welcome to the devnull mods wiki!
+# Welcome to the Dev/Null Mods Wiki!
 - Back to [Dev/Null Mods](https://devakm.github.io/devnull/index.html)
 
 ## Elder Scrolls 4R: Oblivion Remastered

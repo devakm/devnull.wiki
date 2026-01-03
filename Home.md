@@ -4,9 +4,9 @@
 - Back to [Dev/Null Mods](https://devakm.github.io/devnull/index.html)
 
 ## Elder Scrolls 4R: Oblivion Remastered
-- 2026-01-01 update: Oscuro's Oblivion Overhaul Remastered FULL version is in the final stage of alpha testing now. You can find more details on the OOO Discord server. Beta testers needed.
+- 2026-01-01 update: Oscuro's Oblivion Overhaul Remastered FULL version is in the final stage of alpha testing now. You can find more details on the [OOO Discord server](https://discord.gg/HM9SQSMehg). Beta testers needed.
 - [TES4R Oblivion Remastered: Oscuro's Oblivion Overhaul Remastered Slim](https://www.nexusmods.com/oblivionremastered/mods/2759)
-- Check out [Opulent Outfits: Mages of Cyrodiil](https://www.nexusmods.com/oblivionremastered/mods/2833)
+- [Opulent Outfits: Mages of Cyrodiil](https://www.nexusmods.com/oblivionremastered/mods/2833)
 - [TES4R Oblivion Remastered: Oblivion Remastered and the Oblivion Construction Set](https://github.com/devakm/devnull/wiki/Oblivion-Remastered-and-the-Oblivion-Construction-Set)
 
 ## Elder Scrolls 4: Oblivion

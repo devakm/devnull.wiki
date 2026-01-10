@@ -16,8 +16,8 @@
 - [FCOM: Convergence (on NexusMods)](https://www.nexusmods.com/oblivion/mods/12249) and [(Archive version)](https://web.archive.org/web/20110808135110/http://devnull.sweetdanger.net/convergence.html)
 - [UESP CS Wiki: Oblivion Mods FAQ](https://cs.uesp.net/wiki/Oblivion_Mods_FAQ) (from 2006-2009, this was the mod-players handbook, and inspired many later guides)
 - [UESP CS Wiki: De-Isolation Tutorial](https://cs.uesp.net/w/index.php?title=De-Isolation_Tutorial) (circa 2008)
-- [TOTO: The Oblivion Texture Overhaul](https://devakm.github.io/devnull/Oblivion-Texture-Overhaul.html) -- [(Archive)](https://web.archive.org/web/20110808141630/http://devnull.sweetdanger.net/obliviontextureoverhaul.html)
-- [TOQL: The Oblivion Quest List ](https://devakm.github.io/devnull/Quests.html)-- [(Archive)](https://web.archive.org/web/20111002180809/http://knol.google.com/k/toql-the-oblivion-quest-list)
+- [TOTO: The Oblivion Texture Overhaul](https://devakm.github.io/devnull/Oblivion-Texture-Overhaul.html) (NEW) -- Archive version here: [(Archive)](https://web.archive.org/web/20110808141630/http://devnull.sweetdanger.net/obliviontextureoverhaul.html)
+- [TOQL: The Oblivion Quest List ](https://devakm.github.io/devnull/Quests.html) (NEW) -- Archive version here: [(Archive)](https://web.archive.org/web/20111002180809/http://knol.google.com/k/toql-the-oblivion-quest-list)
 
 ## FoundryVTT: Generic Universal Role-Playing System (GURPS)
 - [Night Vision for GURPS Game Aid](https://foundryvtt.com/packages/gurps-night-vision)

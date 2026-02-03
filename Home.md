@@ -18,6 +18,7 @@
 - [UESP CS Wiki: De-Isolation Tutorial](https://cs.uesp.net/w/index.php?title=De-Isolation_Tutorial) (circa 2008)
 - [TOTO: The Oblivion Texture Overhaul](https://devakm.github.io/devnull/Oblivion-Texture-Overhaul.html) (NEW) -- Archive version here: [(Archive)](https://web.archive.org/web/20110808141630/http://devnull.sweetdanger.net/obliviontextureoverhaul.html)
 - [TOQL: The Oblivion Quest List ](https://devakm.github.io/devnull/Quests.html) (NEW) -- Archive version here: [(Archive)](https://web.archive.org/web/20111002180809/http://knol.google.com/k/toql-the-oblivion-quest-list)
+- [TES4Gecko](https://github.com/devakm/TES4Gecko) the classic plugin editor for Oblivion
 
 ## FoundryVTT: Generic Universal Role-Playing System (GURPS)
 - [Night Vision for GURPS Game Aid](https://foundryvtt.com/packages/gurps-night-vision)

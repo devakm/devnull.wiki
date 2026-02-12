@@ -12,7 +12,7 @@
 ## Elder Scrolls 4: Oblivion
 - [FCOM: Convergence Homepage](https://devakm.github.io/devnull/FCOM_Convergence.html) (NEW)
 - [TES4 Oblivion Dev/Null](https://devakm.github.io/devnull/devakm-mods.html) (NEW), aka the devakm mods "master page". The archive version is [(Archive)](https://web.archive.org/web/20110810132556/http://devnull.sweetdanger.net/home.html).
-- [Oscuro's Oblivion Overhaul (on NexusMods)](https://www.nexusmods.com/oblivion/mods/15256) and [Oscuro's Oblivion Overhaul Guide (Archive)](https://web.archive.org/web/20110808134141/http://devnull.sweetdanger.net/OOO/)
+- [Oscuro's Oblivion Overhaul (on NexusMods)](https://www.nexusmods.com/oblivion/mods/15256) and [Oscuro's Oblivion Overhaul Guide](https://devakm.github.io/devnull/OOO/OOO_Guide.html) (NEW) -- Archive version here: [(Archive)](https://web.archive.org/web/20110808134141/http://devnull.sweetdanger.net/OOO/)
 - [FCOM: Convergence (on NexusMods)](https://www.nexusmods.com/oblivion/mods/12249) and [(Archive version)](https://web.archive.org/web/20110808135110/http://devnull.sweetdanger.net/convergence.html)
 - [UESP CS Wiki: Oblivion Mods FAQ](https://cs.uesp.net/wiki/Oblivion_Mods_FAQ) (from 2006-2009, this was the mod-players handbook, and inspired many later guides)
 - [UESP CS Wiki: De-Isolation Tutorial](https://cs.uesp.net/w/index.php?title=De-Isolation_Tutorial) (circa 2008)

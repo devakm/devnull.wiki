@@ -23,7 +23,7 @@ Some issues have still not been solved, though. Here is a partial list:
 - Plugins altered to run in Remastered cannot be reliably opened in Construction Set, but CSE seems to handle Remastered quirks much better (or at least ignore them).
 
 Script Message Variables:
-- There is a good description of this issue and how to hack it with a hex here: https://forums.nexusmods.com/topic/13515673-oblivion-remaster-cant-get-message-function-to-print-variable-with-g-or-0f/ 
+- There is a good description of this issue and how to hack it with a hex editor here: https://forums.nexusmods.com/topic/13515673-oblivion-remaster-cant-get-message-function-to-print-variable-with-g-or-0f/ 
 - I created python script to automate most of the above script variable patching process here: https://github.com/devakm/OblivionRemastered_SCDA_message_patcher
 - I verified this solution works with ML2 localization files.
 - An alternate way to tackle this problem is to use [Mad OBScript Extender](https://www.nexusmods.com/oblivionremastered/mods/4819) + [ConsoleUtils - UE4SS](https://www.nexusmods.com/oblivionremastered/mods/5021). However, this means also abandoning localization support for any scripts that need a variable passed in.

@@ -12,7 +12,7 @@ Post-processing steps using xEdit scripts.
 - Run one of the xEdit **Magic** scripts to generate a [Magic Loader 2](https://www.nexusmods.com/oblivionremastered/mods/1966) localization JSON for all in-game text. These are [Magic Keystrings](https://www.nexusmods.com/oblivionremastered/mods/4731), Magic Messages, and Magic Cell Exporter by [Pandreya]( https://next.nexusmods.com/profile/Pandreya/mods?gameId=7587) 
 
 - New objects must use [UE4SS](https://www.nexusmods.com/oblivionremastered/mods/32) and [TesSyncMapInjector](https://www.nexusmods.com/oblivionremastered/mods/1272 ) to map the Oblivion FormId to a UE5 form path. 
-- Most Cell changes/additions require extra data to register with UE5 layer, which can be solved using the xEdit fixmod script https://www.nexusmods.com/oblivionremastered/mods/1132
+- Most Cell changes/additions require extra data to register with UE5 layer, which can be solved using the [xEdit fixmod script](https://www.nexusmods.com/oblivionremastered/mods/1132) 
 
 Some issues have still not been solved, though. Here is a partial list:
 - Most additions to vanilla cells work fine if you follow the above steps, with the notable exception of most light sources.

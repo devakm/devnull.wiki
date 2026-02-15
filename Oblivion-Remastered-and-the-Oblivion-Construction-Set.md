@@ -16,8 +16,8 @@ https://www.nexusmods.com/oblivionremastered/mods/4731
 
 Some issues have still not been solved, though. Here is a partial list:
 - The Construction Set (and CSE) Script Compiler works fine for Remastered except when you need to pass Script Variables to the new message Localization layer in UE5. There is a good description of this issue and how to hack it here: https://forums.nexusmods.com/topic/13515673-oblivion-remaster-cant-get-message-function-to-print-variable-with-g-or-0f/ 
-I created python script to automate most of this process here: https://github.com/devakm/OblivionRemastered_SCDA_message_patcher
-Direct support for this quirck of Remastered would be better handled directly in CSE, but for now at least the patcher script implements Hexaee's suggested fix at scale, making it an easily repeatable workflow process step for multiple messages in multiple scripts for a specific plugin. 
+-- I created python script to automate most of this process here: https://github.com/devakm/OblivionRemastered_SCDA_message_patcher
+-- Direct support for this quirck of Remastered would be better handled directly in CSE, but for now at least the patcher script implements Hexaee's suggested fix at scale, making it an easily repeatable workflow process step for multiple messages in multiple scripts for a specific plugin. 
 - Plugins altered to run in Remastered cannot be reliably opened in Construction Set, but CSE seems to handle Remestered quirks much better (or at least ignore them).
 
 All artwork, text and many settings are now in the UE5 layer, which can be modified only using UE tools such as FModel, retoc, and UAssetGUI, but these tools are out of scope for this page currently.

@@ -24,7 +24,7 @@ Some issues have still not been solved, though. Here is a partial list:
 
 Script Variables:
 - There is a good description of this issue and how to hack it with a hex here: https://forums.nexusmods.com/topic/13515673-oblivion-remaster-cant-get-message-function-to-print-variable-with-g-or-0f/ 
-- I created python script to automate most of the above script variable hack process here: https://github.com/devakm/OblivionRemastered_SCDA_message_patcher
+- I created python script to automate most of the above script variable patching process here: https://github.com/devakm/OblivionRemastered_SCDA_message_patcher
 - I verified this solution works with ML2 localization files.
 - An alternate way to tackle this problem is to use [Mad OBScript Extender](https://www.nexusmods.com/oblivionremastered/mods/4819) + [ConsoleUtils - UE4SS](https://www.nexusmods.com/oblivionremastered/mods/5021). However, this means also abandoning localization support for any scripts that need a variable passed in.
 - Support for this quirk of Remastered would be better handled directly in CSE, but for now at least the patcher script implements Hexaee's suggested fix at scale, making it an easily repeatable workflow process step for multiple messages in multiple scripts for a specific plugin. 

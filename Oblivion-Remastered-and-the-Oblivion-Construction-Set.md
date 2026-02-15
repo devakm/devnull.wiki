@@ -13,6 +13,9 @@ Post-processing steps using xEdit scripts.
 https://www.nexusmods.com/oblivionremastered/mods/4731
 - New objects must use UE4SS TesSyncMapInjector to map the Oblivion FormId to a UE5 form path. https://www.nexusmods.com/oblivionremastered/mods/1272
 - Most Cell changes/additions require extra data to register with UE5 layer, which can be solved using the xEdit fixmod script https://www.nexusmods.com/oblivionremastered/mods/1132
+- Most additions to vanilla cells work fine if you follow the above steps, with the notable exception of most light sources.
+- Many vanilla cell changes will not be reflected in-game without also changing the map in UE5.
+- New cells are supported by Magic Loader 2, but pathgrids, lighting, and water level have not been fully decoded yet.
 
 Some issues have still not been solved, though. Here is a partial list:
 - The Construction Set (and CSE) Script Compiler works fine for Remastered except when you need to pass Script Variables to the new message Localization layer in UE5. There is a good description of this issue and how to hack it here: https://forums.nexusmods.com/topic/13515673-oblivion-remaster-cant-get-message-function-to-print-variable-with-g-or-0f/ 

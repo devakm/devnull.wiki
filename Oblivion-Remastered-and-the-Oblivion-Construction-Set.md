@@ -24,7 +24,7 @@ Some issues have still not been solved, though. Here is a partial list:
 
 Script Variables:
 - There is a good description of this issue and how to hack it with a hex here: https://forums.nexusmods.com/topic/13515673-oblivion-remaster-cant-get-message-function-to-print-variable-with-g-or-0f/ 
-- I created python script to automate most of the above process here: https://github.com/devakm/OblivionRemastered_SCDA_message_patcher
+- I created python script to automate most of the above script variable hack process here: https://github.com/devakm/OblivionRemastered_SCDA_message_patcher
 - Support for this quirk of Remastered would be better handled directly in CSE, but for now at least the patcher script implements Hexaee's suggested fix at scale, making it an easily repeatable workflow process step for multiple messages in multiple scripts for a specific plugin. 
 
 All artwork, text and many settings are now in the UE5 layer, which can be modified only using UE tools such as FModel, retoc, and UAssetGUI, but these tools are out of scope for this page currently.

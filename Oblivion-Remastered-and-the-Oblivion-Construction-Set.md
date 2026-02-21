@@ -15,7 +15,8 @@ Post-processing steps using xEdit scripts.
 - Most Cell changes/additions require extra data to register with UE5 layer, which can be solved using the [xEdit fixmod script](https://www.nexusmods.com/oblivionremastered/mods/1132) 
 
 Some issues have still not been solved, though. Here is a partial list:
-- Most additions to vanilla cells work fine if you follow the above steps, with the notable exception of most light sources.
+- Most additions to vanilla cells work fine if you follow the above steps, with the notable exception of most new light sources.
+- New light sources (i.e., new light source base objects) do not work and will crash the game. New cell placements of vanilla light sources do not crash the game, but also have no visible effect.
 - Many vanilla cell changes will not be reflected in-game without also changing the map in UE5.
 - New cells are supported by Magic Loader 2, but pathgrids, lighting, and water level have not been fully decoded yet.
 - Fan developers are working on projects to close this gap by creating a plugin compiler to build UE5 maps. 

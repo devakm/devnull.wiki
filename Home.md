@@ -4,7 +4,7 @@
 - Back to [Dev/Null Mods](https://devakm.github.io/devnull/index.html)
 
 ## Elder Scrolls 4R: Oblivion Remastered
-- 2026-05-18 update: **Oscuro's Oblivion Overhaul Remastered FULL** version is in the final stage of alpha testing now. You can find more details in the [OOORF Overview](https://devakm.github.io/devnull/OOO/OBR/overview.html) and on the [OOO Discord server](https://discord.gg/HM9SQSMehg). Beta testers needed.
+- 2026-10-18 update: **Oscuro's Oblivion Overhaul Remastered FULL** [alpha92](https://github.com/devakm/OblivionRemastered_OOO/releases/tag/alpha92) is out. It adds 21 new item sets, including the Light of Dawn sword in four restoration stages, and completes all the classic OOO dungeons. alpha92 requires the "UE4SS new" update. See the [OOORF Overview](https://devakm.github.io/devnull/OOO/OBR/overview.html), [New Items](https://devakm.github.io/devnull/OOO/OBR/new-Items.html), [Devlog](https://devakm.github.io/devnull/OOO/OBR/devlog.html), and the [OOO Discord server](https://discord.gg/HM9SQSMehg). Beta testers needed.
 - [TES4R Oblivion Remastered: Oscuro's Oblivion Overhaul Remastered Slim](https://www.nexusmods.com/oblivionremastered/mods/2759)
 - [Opulent Outfits: Mages of Cyrodiil](https://www.nexusmods.com/oblivionremastered/mods/2833)
 - [TES4R Oblivion Remastered: Oblivion Remastered and the Oblivion Construction Set](https://github.com/devakm/devnull/wiki/Oblivion-Remastered-and-the-Oblivion-Construction-Set)
